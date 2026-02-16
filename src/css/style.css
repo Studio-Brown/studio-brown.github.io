@@ -1,21 +1,103 @@
-/* Image container styles */
+:root {
+    --primary-color: #abb69f;
+    --secondary-color: #d2bcb2;
+    --white-color: #473d38;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+    font-family: 'DM Sans', monospace;
+    line-height: 1.6;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    position: relative;
+    min-height: 100%;
+}
+
+.page-content {
+  position: relative;
+  min-height: 100vh;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+}
+
 .image-container {
   position: relative;
+  width: 100%;
+  min-height: 150vh;
   display: flex;
   justify-content: center;
-  margin: 20px -10px;
-  overflow: hidden;
+  align-items: flex-start;
+  z-index: 2;
+  pointer-events: none;
+  margin: 0;
+  padding: 0;
+}
+
+.image-container > * {
+  pointer-events: auto;
+  position: relative;
+  z-index: 2;
 }
 
 .image-container img {
-  max-width: 130vw;
-  height: auto;
-  display: block;
+  width: auto;
+  max-width: 90vw;
+  max-height: 125vh;
+  object-fit: contain;
+  object-position: center top;
+  margin: 0;
+  position: relative;
+  top: 0;
+  transform: none;
+}
+
+/* Bottom section */
+.bottom-section {
+  position: relative;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 0 20px;
+  z-index: 1;
+  background-color: var(--secondary-color);
+  margin-top: -100px;
+}
+
+/* Bottom text */
+.bottom-text {
+  text-align: right;
+  color: var(--white-color);
+  padding: 0 20px;
+}
+
+.bottom-text p {
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--white-color);
+  font-size: 0.9em;
+  margin-top: 0;
 }
 
 .image-text {
   position: absolute;
-  font-family: 'DM Sans', monospace;
+  font-family: 'Futura', monospace;
+  font-weight: 100;
+  font-size: 24px;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -24,23 +106,9 @@
   width: 100%;
   padding: 0 20px;
   box-sizing: border-box;
-  z-index: 1;
+  z-index: 3;
 }
 
-/* Define primary color variable */
-:root {
-    --primary-color: #8e796e;
-    /* Set the primary color */
-    --secondary-color: #473d38;
-    /* Set the secondary color */
-    --white-color: #a08f86;
-}
-body {
-    font-family: 'DM Sans', monospace;
-    line-height: 1.6;
-    background-color: var(--secondary-color);
-    color: var(--primary-color);
-}
 nav {
     position: fixed;
     top: 40px;
@@ -107,10 +175,10 @@ nav ul li a:hover {
   }
 
 .index {
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .card {

@@ -6,23 +6,6 @@
 
 
   <url>
-    <loc>https://studio-brown.github.io/about/</loc>
-    
-      <lastmod>2025-08-09</lastmod>
-    
-
-    
-    
-
-    
-    
-    
-
-    
-    
-  </url>
-
-  <url>
     <loc>https://studio-brown.github.io/art/</loc>
     
       <lastmod>2025-09-25</lastmod>
@@ -42,7 +25,7 @@
   <url>
     <loc>https://studio-brown.github.io/</loc>
     
-      <lastmod>2025-08-06</lastmod>
+      <lastmod>2025-09-28</lastmod>
     
 
     
@@ -62,7 +45,7 @@
     
     
       <image:image>
-        <image:loc>https://studio-brown.github.io/img/flower/desert_flower.png</image:loc>
+        <image:loc>https://studio-brown.github.io/img/flower/black_flower_no_bg.png</image:loc>
       </image:image>
     
   </url>
@@ -71,6 +54,23 @@
     <loc>https://studio-brown.github.io/more/</loc>
     
       <lastmod>2025-09-25</lastmod>
+    
+
+    
+    
+
+    
+    
+    
+
+    
+    
+  </url>
+
+  <url>
+    <loc>https://studio-brown.github.io/about/</loc>
+    
+      <lastmod>2025-08-09</lastmod>
     
 
     
